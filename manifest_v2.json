@@ -25,7 +25,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "交流QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=K8Z5UHp24PfiRMeH3a8ayTmFk8LZPvi%2F0OathYAaVIYl5MBX9uKZn%2FNJqDh34ZFv&busi_data=eyJncm91cENvZGUiOiIxMTI1MTEzMDg3IiwidG9rZW4iOiJ2YTErY0xuOTFHT1o3bG52UVAyMGRLbU40SjR6N2FYdGFBcEhHajlETDNqenJ6MG1lQVJZbGx1azErT2g2UVpxIiwidWluIjoiMjU0MDcwOTQ5MSJ9&data=AYP0nBnuQskm0L027ZgJ2kJAlCQcK_t4BTm5iXJWf2X6_jbqKRqRjpblOU-5GVNn2foGSwmbosGTVaLiCZVOOQ&svctype=4&tempid=h5_group_info",
+      "icon": "wechat-logo"
+    }
+  ],
   "downloads": {
     "xmb10p": {
       "version": "0.9.0",
