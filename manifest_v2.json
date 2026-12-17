@@ -32,7 +32,7 @@
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
-      "required": [
+      "recommended": [
         {
           "type": "resource",
           "id": "corona"
