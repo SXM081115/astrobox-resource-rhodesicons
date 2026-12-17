@@ -6,10 +6,13 @@
     "description": "《罗德岛终端》是一款《明日方舟》美术风格的图标包。40 枚图标以深灰圆底、蓝白配色与工业切角设计，呈现罗德岛终端的视觉风格。支持动态万年历，计时器和秒表独立绘制48 px 小尺寸图标，让细节延伸至表盘。",
     "preview": [
       "media/00-cover.jpg",
+      "media/01-two-columns.jpg",
+      "media/02-single-column.jpg",
       "media/01-launcher.jpg",
       "media/02-48px-watchface.png",
       "media/03-112px-48px.png",
       "media/04-calendar.png",
+      "media/03-models.png",
       "media/05-all-icons.png",
       "media/06-copyright.png"
     ],
