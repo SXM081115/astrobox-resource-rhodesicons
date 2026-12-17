@@ -1,0 +1,43 @@
+{
+  "item": {
+    "id": "rhodesicons",
+    "restype": "res_pack",
+    "name": "罗德岛终端",
+    "description": "《罗德岛终端》是一款《明日方舟》美术风格的图标包。40 枚图标以深灰圆底、蓝白配色与工业切角设计，呈现罗德岛终端的视觉风格。支持动态万年历，计时器和秒表独立绘制48 px 小尺寸图标，让细节延伸至表盘。",
+    "preview": [
+      "media/00-cover.jpg",
+      "media/01-launcher.jpg",
+      "media/02-48px-watchface.png",
+      "media/03-112px-48px.png",
+      "media/04-calendar.png",
+      "media/05-all-icons.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/00-cover.jpg",
+    "author": [
+      {
+        "name": "bandbbs_874728",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.9.0",
+      "file_name": "downloads/ri_blue_p67-p67-3.101.043.crpack",
+      "versionCode": 9
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "corona"
+        }
+      ]
+    }
+  }
+}
