@@ -3,7 +3,7 @@
     "id": "rhodesicons",
     "restype": "res_pack",
     "name": "罗德岛终端",
-    "description": "《罗德岛终端》是一款《明日方舟》美术风格的图标包。40 枚图标以深灰圆底、蓝白配色与工业切角设计，呈现罗德岛终端的视觉风格。支持动态万年历，计时器和秒表独立绘制48 px 小尺寸图标，让细节延伸至表盘。",
+    "description": "《罗德岛终端》是一款《明日方舟》美术风格的图标包。40 枚图标以深灰圆底、蓝白配色与工业切角设计，呈现罗德岛终端的视觉风格。支持动态万年历，计时器和秒表独立绘制48 px 小尺寸图标，让细节延伸至表盘。\n\n9Pro固件支持版本:3.1.190",
     "preview": [
       "media/00-cover.jpg",
       "media/01-two-columns.jpg",
@@ -30,6 +30,11 @@
       "title": "交流QQ群",
       "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=K8Z5UHp24PfiRMeH3a8ayTmFk8LZPvi%2F0OathYAaVIYl5MBX9uKZn%2FNJqDh34ZFv&busi_data=eyJncm91cENvZGUiOiIxMTI1MTEzMDg3IiwidG9rZW4iOiJ2YTErY0xuOTFHT1o3bG52UVAyMGRLbU40SjR6N2FYdGFBcEhHajlETDNqenJ6MG1lQVJZbGx1azErT2g2UVpxIiwidWluIjoiMjU0MDcwOTQ5MSJ9&data=AYP0nBnuQskm0L027ZgJ2kJAlCQcK_t4BTm5iXJWf2X6_jbqKRqRjpblOU-5GVNn2foGSwmbosGTVaLiCZVOOQ&svctype=4&tempid=h5_group_info",
       "icon": "wechat-logo"
+    },
+    {
+      "title": "环上方舟",
+      "url": "https://abox.run/open?source=resv2&id=com.arknights.spoor.gacha&provider=OfficialV2",
+      "icon": "code"
     }
   ],
   "downloads": {
@@ -57,6 +62,11 @@
       "version": "0.10.0",
       "file_name": "downloads/Band-11-NFC-4.100.179.crpack",
       "versionCode": 10
+    },
+    "xmb9p": {
+      "version": "0.10.1",
+      "file_name": "downloads/Rhodes-Island-Band-9-Pro-3.1.190-v0.10.1.crpack",
+      "versionCode": 11
     }
   },
   "ext": {
