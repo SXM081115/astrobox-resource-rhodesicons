@@ -13,7 +13,7 @@
       "media/03-112px-48px.png",
       "media/04-calendar.png",
       "media/03-models.png",
-      "media/05-all-icons.png",
+      "media/手环10Pro-图标总览.png",
       "media/06-copyright.png"
     ],
     "icon": "media/icon.png",
@@ -44,34 +44,34 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "0.9.0",
-      "file_name": "downloads/ri_blue_p67-p67-3.101.043.crpack",
-      "versionCode": 9
+      "version": "0.9.1",
+      "file_name": "downloads/Band-10-Pro-3.101.043-v0.9.1.crpack",
+      "versionCode": 10
     },
     "xmb10": {
-      "version": "0.10.0",
-      "file_name": "downloads/Band-10-3.1.33.crpack",
-      "versionCode": 10
+      "version": "0.10.1",
+      "file_name": "downloads/Band-10-3.1.33-v0.10.1.crpack",
+      "versionCode": 11
     },
     "xmb10nfc": {
-      "version": "0.10.0",
-      "file_name": "downloads/Band-10-NFC-3.1.33.crpack",
-      "versionCode": 10
+      "version": "0.10.1",
+      "file_name": "downloads/Band-10-NFC-3.1.33-v0.10.1.crpack",
+      "versionCode": 11
     },
     "xmb11": {
-      "version": "0.10.0",
-      "file_name": "downloads/Band-11-4.100.179.crpack",
-      "versionCode": 10
+      "version": "0.10.1",
+      "file_name": "downloads/Band-11-4.100.179-v0.10.1.crpack",
+      "versionCode": 11
     },
     "xmb11nfc": {
-      "version": "0.10.0",
-      "file_name": "downloads/Band-11-NFC-4.100.179.crpack",
-      "versionCode": 10
+      "version": "0.10.1",
+      "file_name": "downloads/Band-11-NFC-4.100.179-v0.10.1.crpack",
+      "versionCode": 11
     },
     "xmb9p": {
-      "version": "0.10.1",
-      "file_name": "downloads/Rhodes-Island-Band-9-Pro-3.1.190-v0.10.1.crpack",
-      "versionCode": 11
+      "version": "0.10.2",
+      "file_name": "downloads/Band-9-Pro-3.1.190-v0.10.2.crpack",
+      "versionCode": 12
     }
   },
   "ext": {
